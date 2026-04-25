@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Next-Gen Performance</title>
+    <meta name="description"
+        content="Experience the power of M5 and M4 Air laptops. Premium engineering for modern professionals.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <a href="#home" class="brand">NEXUS</a>
+        <ul class="nav-links">
+            <li><a href="#home">홈페이지</a></li>
+            <li><a href="#products">제품소개</a></li>
+            <li><a href="#contact">문의하기</a></li>
+        </ul>
+    </nav>
+
+    <!-- Section 1: Home (Banner) -->
+    <section id="home">
+        <div class="container fade-in">
+            <h1>Infinite Power.<br>Purified Design.</h1>
+            <p class="hero-sub">단순한 하드웨어를 넘어, 당신의 창의성을 현실로 일깨우는 기술적 혁신. 차세대 M5 시리즈와 함께 한계를 넘어선 성능을 경험하십시오.</p>
+            <div class="cta-group">
+                <a href="#products" class="btn primary-btn">제품 살펴보기</a>
+                <a href="#contact" class="btn secondary-btn">1:1 상담 신청</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Products -->
+    <section id="products">
+        <div class="container">
+            <h2>The New Lineup</h2>
+            <div class="products-grid">
+                <!-- Product 1: MacBook Pro M5 -->
+                <article class="product-card">
+                    <img src="m5.png" alt="MacBook Pro M5" class="product-image">
+                    <span class="release-tag">Launched Oct 2025</span>
+                    <h3 class="product-name">MacBook Pro M5</h3>
+                    <p class="description">압도적인 12코어 성능. 무거운 작업도 소리 없이 완벽하게 처리하는 프로페셔널의 필수품입니다.</p>
+                    <div class="performance-list">
+                        <div class="performance-item">
+                            <span class="label">프로세서</span>
+                            <span class="value">M5 Performance Chip</span>
+                        </div>
+                        <div class="performance-item">
+                            <span class="label">디스플레이</span>
+                            <span class="value">Liquid Retina XDR</span>
+                        </div>
+                        <div class="performance-item">
+                            <span class="label">지속성</span>
+                            <span class="value">최대 22시간 배터리</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2: MacBook Air M4 -->
+                <article class="product-card">
+                    <img src="m4_air.png" alt="MacBook Air M4" class="product-image">
+                    <span class="release-tag">Available Now</span>
+                    <h3 class="product-name">MacBook Air M4</h3>
+                    <p class="description">놀라울 만큼 얇은 폼팩터. 하루 종일 지속되는 배터리로 어디서나 최고의 경험을 제공합니다.</p>
+                    <div class="performance-list">
+                        <div class="performance-item">
+                            <span class="label">프로세서</span>
+                            <span class="value">M4 Efficiency Chip</span>
+                        </div>
+                        <div class="performance-item">
+                            <span class="label">휴대성</span>
+                            <span class="value">초경량 1.2kg 설계</span>
+                        </div>
+                        <div class="performance-item">
+                            <span class="label">쿨링</span>
+                            <span class="value">조용한 팬리스 디자인</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2>Got Questions?</h2>
+            <div class="contact-form">
+                <form onsubmit="event.preventDefault(); alert('감사합니다! 곧 연락드리겠습니다.');">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>이름</label>
+                            <input type="text" placeholder="성함을 입력하세요" required>
+                        </div>
+                        <div class="input-group">
+                            <label>이메일</label>
+                            <input type="email" placeholder="email@example.com" required>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>제품 선택</label>
+                        <select
+                            style="width: 100%; padding: 1.2rem; background: rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; color: white; font-family: inherit;">
+                            <option>MacBook Pro M5</option>
+                            <option>MacBook Air M4</option>
+                            <option>기타 문의</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>메시지</label>
+                        <textarea rows="5" placeholder="궁금하신 내용을 남겨주세요" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">보내기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer
+        style="padding: 4rem 2rem; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); color: var(--text-secondary); font-size: 0.9rem;">
+        <p>&copy; 2026 NEXUS Technologies. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
